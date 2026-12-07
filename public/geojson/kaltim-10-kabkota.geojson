@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Kab. Mahakam Ulu", "type": "Kabupaten" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[113.85, 0.25], [114.6, 0.05], [115.45, 0.35], [115.85, 1.05], [115.35, 1.6], [114.4, 1.35], [113.85, 0.75], [113.85, 0.25]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kab. Kutai Barat", "type": "Kabupaten" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[114.6, -0.95], [115.65, -1.05], [116.15, -0.35], [115.85, 0.3], [115.45, 0.35], [114.6, 0.05], [114.6, -0.95]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kab. Kutai Kartanegara", "type": "Kabupaten" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[115.65, -1.05], [116.85, -1.05], [117.45, -0.65], [117.35, 0.15], [116.75, 0.55], [115.85, 0.3], [116.15, -0.35], [115.65, -1.05]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kota Samarinda", "type": "Kota" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[117.05, -0.62], [117.28, -0.62], [117.28, -0.38], [117.05, -0.38], [117.05, -0.62]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kota Balikpapan", "type": "Kota" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[116.72, -1.32], [117.02, -1.32], [117.02, -1.1], [116.72, -1.1], [116.72, -1.32]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kab. Penajam Paser Utara", "type": "Kabupaten" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[116.25, -1.55], [116.72, -1.45], [116.72, -1.05], [116.2, -1.05], [116.25, -1.55]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kab. Paser", "type": "Kabupaten" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[115.55, -2.4], [116.45, -2.35], [116.55, -1.6], [116.25, -1.55], [116.2, -1.05], [115.65, -1.15], [115.55, -2.4]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kab. Kutai Timur", "type": "Kabupaten" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[115.85, 0.3], [116.75, 0.55], [117.45, 0.15], [118.45, 0.85], [117.95, 1.55], [116.55, 1.55], [115.85, 1.05], [115.85, 0.3]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kota Bontang", "type": "Kota" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[117.38, 0.05], [117.56, 0.05], [117.56, 0.22], [117.38, 0.22], [117.38, 0.05]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kab. Berau", "type": "Kabupaten" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[116.55, 1.55], [117.95, 1.55], [118.75, 1.85], [118.2, 2.55], [116.9, 2.45], [116.3, 1.95], [116.55, 1.55]]]
+      }
+    }
+  ]
+}
