@@ -162,7 +162,7 @@ export default function KaltimMapClient() {
           ) : (
             <div
               ref={containerRef}
-              className="h-[420px] w-full overflow-hidden rounded-lg border border-slate-200"
+              className="relative z-0 h-[420px] w-full overflow-hidden rounded-lg border border-slate-200"
             />
           )}
         </div>
